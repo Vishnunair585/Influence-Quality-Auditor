@@ -1,6 +1,4 @@
-Your project is solid, but your positioning is weak. Right now it looks like a college assignment, not something people would care about. A good README should sell *why this matters*, not just *what it does*. Here’s a version that actually does that.
 
----
 
 # 🛡️ Influence Quality Auditor
 
